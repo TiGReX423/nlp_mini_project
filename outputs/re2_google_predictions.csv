@@ -1,0 +1,424 @@
+﻿entry_name;character;speaker_code;category;source_text;reference_text;prediction_text
+CF001_0010_pl0000;Leon;pl0000;unknown;No one's around...?;Никого нет?..;Никого нет рядом...?
+CF001_0020_pl0000;Leon;pl0000;unknown;That's weird...;Странно.;Это странно...
+CF001_0030_pl0000;Leon;pl0000;unknown;...Huh?;А?;...Хм?
+CF005_0010_pl0000;Leon;pl0000;unknown;Hello? Anybody there!?;Эй?.. Есть тут кто-нибудь?!;Привет? Есть кто-нибудь?!
+CF005_0020_pl0000;Leon;pl0000;unknown;Something's not right...;Что-то не так...;Что-то не так...
+CF092_0010_pl0000;Leon;pl0000;unknown;OK...;Что ж...;ХОРОШО...
+CF093_0020_pl0000;Leon;pl0000;unknown;Gimme your hand!;Дай мне руку!;Дай мне свою руку!
+CF093_0023_pl0000;Leon;pl0000;unknown;I got you.;Держу.;Понял тебя.
+CF093_0027_pl0000;Leon;pl0000;unknown;Gimme your other hand!;Давай другую руку!;Дай мне другую руку!
+CF093_0035_pl0000;Leon;pl0000;unknown;Hang in there!;Держись!;Держитесь!
+CF093_0050_pl0000;Leon;pl0000;unknown;Oh my god...;О боже...;Боже мой...
+CF093_0055_pl0000;Leon;pl0000;unknown;Jesus Christ...;Господи...;Иисус Христос...
+CF094_0010_pl0000;Leon;pl0000;unknown;Come on!;Ну же!;Ну давай же!
+CF094_0020_pl0000;Leon;pl0000;unknown;Goddammit!;Чтоб тебя!;Чёрт возьми!
+CF094_0030_pl0000;Leon;pl0000;unknown;Watch out!;Осторожно!;Осторожно!
+CF094_0060_pl0000;Leon;pl0000;unknown;Thanks...;Спасибо...;Спасибо...
+CF094_0080_pl0000;Leon;pl0000;unknown;Leon Kennedy...;Леон Кеннеди...;Леон Кеннеди...
+CF094_0090_pl0000;Leon;pl0000;unknown;There was another officer... I-I couldn't... I couldn't...;Там был еще один офицер... Я не смог... не смог...;Там был ещё один офицер... Я... я не мог... Я не мог...
+CF095_0010_pl0000;Leon;pl0000;unknown;Oh... Oh, what the fuck!?;Ох... какого хрена?!;Ох... Ох, что за хрень!?
+CF095_0020_pl0000;Leon;pl0000;unknown;Huh? What!?;А? Что?!;А? Что?!
+CF095_0008_pl0000;Leon;pl0000;unknown;Hmm...;Хм...;Хм...
+CF095_0009_pl0000;Leon;pl0000;unknown;What...?;Что?..;Что...?
+CF120_0020_pl0000;Leon;pl0000;unknown;Yes! I knew she'd make it.;Да! Я знал, что у нее получится.;Да! Я знала, что у неё всё получится.
+CF120_0040_pl0000;Leon;pl0000;unknown;Yeah, name's Claire. I came into town with her.;Да, это Клэр. Мы вместе приехали в город.;Да, меня зовут Клэр. Я приехала в город вместе с ней.
+CF120_0060_pl0000;Leon;pl0000;unknown;I'm on it.;Понял.;Я этим займусь.
+CF120_0070_pl0000;Leon;pl0000;unknown;Thanks, Lieutenant.;Спасибо, лейтенант.;Спасибо, лейтенант.
+CF190_0010_pl0000;Leon;pl0000;unknown;So it goes underground... Huh.;Так она ведет под землю... Хм.;Значит, оно уходит под землю... Хм.
+CF190_0015_pl0000;Leon;pl0000;unknown;That's it—that's our way out.;Вот он... Вот он, наш выход.;Вот и всё — это наш выход.
+CF190_0020_pl0000;Leon;pl0000;unknown;Lieutenant Branagh! Marvin!;Лейтенант Брэнаг! Марвин!;Лейтенант Брана! Марвин!
+CF190_0030_pl0000;Leon;pl0000;unknown;It's time to go!;Пора уходить!;Пора идти!
+CF190_0035_pl0000;Leon;pl0000;unknown;Hey, Marvin...;Эй, Марвин...;Эй, Марвин...
+CF190_0070_pl0000;Leon;pl0000;unknown;We need to get you to a hospital right now.;Нужно доставить вас в больницу.;Вам необходимо немедленно попасть в больницу.
+CF190_0110_pl0000;Leon;pl0000;unknown;Come on, I've got you—;Ну же, держитесь за меня...;Давай, я тебя достану!
+CF190_0145_pl0000;Leon;pl0000;unknown;Look, we can still make it out of here together, if you just gimme—;Послушайте, мы ведь можем выбраться отсюда вместе, просто дайте мне...;Слушай, мы всё ещё можем выбраться отсюда вместе, если ты просто дашь мне…
+CF190_0170_pl0000;Leon;pl0000;unknown;I understand.;Понимаю.;Я понимаю.
+CF190_0180_pl0000;Leon;pl0000;unknown;I won't let you down, Marvin.;Я вас не подведу, Марвин.;Я тебя не подведу, Марвин.
+CF290_0010_pl0000;Leon;pl0000;unknown;Dammit.;Чтоб тебя.;Чёрт возьми.
+CF320_0005_pl0000;Leon;pl0000;unknown;...Huh?;...Да?;...Хм?
+CF320_0075_pl0000;Leon;pl0000;unknown;Lab?;Лабораторией?;Лаборатория?
+CF420_0010_pl0000;Leon;pl0000;unknown;You sure this is the right way?;Уверена, что нам сюда?;Вы уверены, что это правильный способ?
+CF420_0020_pl2000;Ada;pl2000;unknown;Unfortunately.;К сожалению.;К сожалению.
+CF420_0030_pl0000;Leon;pl0000;unknown;Wait there.;Жди здесь.;Подождите там.
+CF420_0040_pl0000;Leon;pl0000;unknown;Jesus Christ!;Господи боже!;Иисус Христос!
+CF420_0050_pl2000;Ada;pl2000;unknown;Leon! Get out of there!;Леон! Беги оттуда!;Леон! Убирайся оттуда!
+CF560_0010_pl2000;Ada;pl2000;unknown;Bravo.;Браво.;Браво.
+CF560_0020_pl2000;Ada;pl2000;unknown;Gonna burn me alive now?;Сожжешь меня заживо?;Теперь меня сожгут заживо?
+CF560_0040_pl2000;Ada;pl2000;unknown;I'm not the only one after it.;Я не единственная, кто его ищет.;Я не единственный, кто этого хочет.
+CF560_0050_pl2000;Ada;pl2000;unknown;You realize that.;И ты прекрасно об этом знаешь.;Вы это понимаете.
+CF590_0010_pl0000;Leon;pl0000;unknown;Ada...;Ада...;Ада...
+CF590_0020_pl0000;Leon;pl0000;unknown;Ada?;Ада?;Ада?
+CF650_0010_pl0000;Leon;pl0000;unknown;I don't like the sound of that...;Не нравится мне этот звук...;Мне это не нравится...
+CF650_0015_pl0000;Leon;pl0000;unknown;Come on...;Ну же...;Ну давай же...
+CF650_0020_pl0000;Leon;pl0000;unknown;Ada!;Ада!;Ада!
+CF720_0010_pl0000;Leon;pl0000;unknown;Huh. That was easy...;Хм. Не так уж сложно...;Ух. Это было легко...
+CF770_0020_pl0000;Leon;pl0000;unknown;Who's that?;Кто это?;Кто это?
+CF770_0030_pl0000;Leon;pl0000;unknown;Claire!;Клэр!;Клэр!
+CF770_0070_pl0000;Leon;pl0000;unknown;Yeah. But the whole place is coming down.;Ага. Но все здание рушится.;Да. Но всё здание разрушается.
+CF770_0080_pl0000;Leon;pl0000;unknown;Listen to me. You need to get out. Fast!;Послушай, тебе надо выбираться. Быстро!;Послушай меня. Тебе нужно убираться отсюда. Быстро!
+CF770_0120_pl0000;Leon;pl0000;unknown;Claire!? You still there?;Клэр?! Ты еще там?;Клэр?! Ты еще здесь?
+CF770_0150_pl0000;Leon;pl0000;unknown;Forget about me! Just get out of here!;Забудь обо мне! Уходи отсюда!;Забудьте обо мне! Просто убирайтесь отсюда!
+CF770_0170_pl0000;Leon;pl0000;unknown;Dammit!;Черт!;Чёрт возьми!
+CF780_0040_pl0000;Leon;pl0000;unknown;Gotta keep going...!;Надо идти!..;Нужно продолжать двигаться вперед...!
+CF790_0010_pl0000;Leon;pl0000;unknown;Whoa!;Ого!;Ух ты!
+CF790_0015_pl0000;Leon;pl0000;unknown;What the hell...!?;Какого черта?!;Какого черта...!?
+CF790_0020_pl0000;Leon;pl0000;unknown;Oh, shit...;Вот дерьмо...;Вот дерьмо...
+CF790_0030_pl0000;Leon;pl0000;unknown;Alright, come on!;Ну ладно, давай!;Ладно, давайте!
+CF800_0010_pl0000;Leon;pl0000;unknown;Whoa!;Ох, ё!;Ух ты!
+CF800_0020_pl0000;Leon;pl0000;unknown;OK...;Ладно...;ХОРОШО...
+CF800_0030_pl2000;Ada;pl2000;unknown;We'll call it even.;Теперь мы квиты.;Считаем, что счет равный.
+CF860_0040_pl0000;Leon;pl0000;unknown;Look, you need to get out! Fast!;Слушай, тебе надо выбираться! Быстро!;Слушай, тебе нужно убираться! Быстро!
+CF860_0070_pl0000;Leon;pl0000;unknown;Claire, are you still there?;Клэр, ты еще там?;Клэр, ты еще здесь?
+CF860_0090_pl0000;Leon;pl0000;unknown;Don't worry about me! Just get outta here!;Обо мне не волнуйся! Уходи отсюда!;Не беспокойся обо мне! Просто уходи отсюда!
+CONV121_0010_pl0000;Leon;pl0000;unknown;Nothing out here...;Здесь ничего...;Здесь ничего нет...
+CONV342_0010_pl0000;Leon;pl0000;unknown;Waste of time...;Пустая трата времени...;Пустая трата времени...
+CONV079_0010_pl0000;Leon;pl0000;unknown;You all right!?;Ты в порядке?!;С тобой всё в порядке?!
+CONV178_0010_pl0000;Leon;pl0000;unknown;Don't move... I'll be back for you.;Стой там... Я вернусь за тобой.;Не двигайся... Я вернусь за тобой.
+CONV254_0010_pl0000;Leon;pl0000;unknown;Hey! What're you doing!?;Эй! Что ты делаешь?!;Эй! Что ты делаешь?!
+CONV003_0010_pl0000;Leon;pl0000;unknown;Freeze...! I'll shoot!;Стоять!.. Иначе я стреляю!;Замри...! Я буду стрелять!
+CONV070_0010_pl0000;Leon;pl0000;unknown;No way...this can't be!;Что это... Этого не может быть!;Не может быть... этого не может быть!
+CONV295_0010_pl0000;Leon;pl0000;unknown;What the—!?;Какого?..;Что за…!?
+CONV287_0010_pl0000;Leon;pl0000;unknown;This is outta control!;Это настоящее безумие!;Это вышло из-под контроля!
+CONV289_0010_pl0000;Leon;pl0000;unknown;Shit... It's everybody...! They've all turned...;Черт... Они все такие!.. Все обратились...;Черт... Это все...! Они все превратились...
+CONV291_0010_pl0000;Leon;pl0000;unknown;There it is...the station.;Вот он... участок.;Вот она... станция.
+CONV310_0010_pl0000;Leon;pl0000;unknown;Hello...? Is anybody here?;Эй?.. Есть кто-нибудь?;Здравствуйте...? Есть кто-нибудь здесь?
+CONV185_0010_pl0000;Leon;pl0000;unknown;You got this.;Я справлюсь.;У тебя всё получится.
+CONV236_0010_pl0000;Leon;pl0000;unknown;Jesus...;Господи...;Иисус...
+CONV182_0020_pl0000;Leon;pl0000;unknown;I'll get you out!;Я тебя вытащу!;Я тебя вытащу!
+CONV191_0020_pl0000;Leon;pl0000;unknown;Jesus! They're everywhere!;Боже! Они везде!;Боже мой! Они повсюду!
+CONV227_0010_pl0000;Leon;pl0000;unknown;This is not how I imagined my first day...;Не таким я представлял себе свой первый день...;Мой первый день прошел совсем не так, как я себе представляла...
+CONV218_0030_pl0000;Leon;pl0000;unknown;Yeah, but the passage isn't open yet.;Да, но проход пока что закрыт.;Да, но проход ещё не открыт.
+CONV252_0020_pl0000;Leon;pl0000;unknown;What in the—!?;Какого?..;Что за…!?
+CONV229_0010_pl0000;Leon;pl0000;unknown;Still alive...;Еще жив...;Всё ещё жив...
+CONV231_0010_pl0000;Leon;pl0000;unknown;What in God's name...?;Боже, это еще что такое?..;Что, ради Бога...?
+CONV588_0010_pl0000;Leon;pl0000;unknown;What the—!?;Что это?..;Что за…!?
+CONV413_0010_pl0000;Leon;pl0000;unknown;Words won't work on this thing...;Боюсь, слова тут не помогут...;Словами это не описать...
+CONV414_0010_pl0000;Leon;pl0000;unknown;No choice...gotta take it down!;У меня нет выбора... Придется драться.;Нет выбора... нужно это убрать!
+CONV415_0010_pl0000;Leon;pl0000;unknown;Damn. Where is it?;Черт. Куда пропала эта тварь?;Черт. Где же оно?
+CONV574_0010_pl0000;Leon;pl0000;unknown;Somebody's watching me...;За мной кто-то наблюдает...;За мной кто-то наблюдает...
+CONV575_0010_pl0000;Leon;pl0000;unknown;Claire... I hope you made it here.;Клэр... Надеюсь, ты добралась.;Клэр... Надеюсь, ты добралась сюда.
+CONV576_0010_pl0000;Leon;pl0000;unknown;Not exactly how I pictured breaking this in...;Туговато сидит, конечно. Ничего, разношу со временем...;Это совсем не то, как я себе представлял процесс обкатки...
+CONV577_0010_pl0000;Leon;pl0000;unknown;Something tells me he's not a cop.;Что-то подсказывает мне, что он не коп.;Что-то мне подсказывает, что он не полицейский.
+CONV298_0020_pl0000;Leon;pl0000;unknown;Hey! I'm not done talking to you!;Эй! Я с тобой еще не закончил!;Эй! Я ещё не закончил с тобой разговаривать!
+CONV299_0010_pl0000;Leon;pl0000;unknown;Ugh... What in the world...?;Уф... Какого дьявола?..;Уф... Что это вообще такое...?
+CONV300_0010_pl0000;Leon;pl0000;unknown;Marvin... Aw, no... Dammit!;Марвин... О нет... Черт!;Марвин... О нет... Черт возьми!
+CONV301_0010_pl0000;Leon;pl0000;unknown;I'll stop this, lieutenant... I promise.;Я покончу с этим, лейтенант... Обещаю.;Я прекращу это, лейтенант... Обещаю.
+CONV581_0010_pl0000;Leon;pl0000;unknown;Hope I don't have to write a report on this...;Надеюсь, мне не придется писать об этом рапорт...;Надеюсь, мне не придётся писать об этом отчёт...
+CONV307_0010_pl0000;Leon;pl0000;unknown;Jesus Christ...!;Господи!..;Иисус Христос...!
+CONV313_0010_pl0000;Leon;pl0000;unknown;Better get moving.;Лучше уходить отсюда...;Пора двигаться.
+CONV309_0010_pl0000;Leon;pl0000;unknown;This thing won't die!;А эта тварь живучая!;Эта штука никак не умрёт!
+CONV302_0010_pl0000;Leon;pl0000;unknown;Hmm... What are they after?;Хм... Что им нужно?;Хм... Чего они хотят?
+CONV303_0010_pl0000;Leon;pl0000;unknown;That's not good.;Это плохо.;Это нехорошо.
+CONV304_0010_pl0000;Leon;pl0000;unknown;Gimme a break.;Да хорош...;Дайте мне передохнуть.
+CONV305_0010_pl2000;Ada;pl2000;unknown;We might want to open the shutter.;Возможно, придется поднять заграждение.;Возможно, нам стоит открыть ставни.
+CONV306_0010_pl2000;Ada;pl2000;unknown;Open the damn shutter already!;Может, уже поднимешь чертово заграждение?;Открой уже наконец ставни!
+CONV612_0010_pl2000;Ada;pl2000;unknown;What a mess...;Ну и бардак...;Какой бардак...
+CONV319_0010_pl0000;Leon;pl0000;unknown;Holy shit!!!;Ох, черт!;Черт возьми!!!
+CONV323_0010_pl0000;Leon;pl0000;unknown;Chew on that...you overgrown son of a bitch.;На, жри... Переросток долбаный!;Поразмышляй над этим... ты, переросший сукин сын.
+CONV324_0010_pl2000;Ada;pl2000;unknown;Leon, up here!;Леон, сюда!;Леон, сюда!
+CONV422_0010_pl2000;Ada;pl2000;unknown;You can run, Annette, but you can't hide.;Беги-беги, Аннет. Но тебе не спрятаться.;Аннет, ты можешь бежать, но спрятаться не сможешь.
+CONV423_0010_pl2000;Ada;pl2000;unknown;It's secret weapon time.;Пришло время для секретного оружия.;Пришло время для секретного оружия.
+CONV424_0010_pl2000;Ada;pl2000;unknown;Candy from a baby.;Легче легкого.;Конфета от младенца.
+CONV403_0010_pl2000;Ada;pl2000;unknown;Got you now.;Попалась.;Теперь я тебя понял.
+CONV428_0010_pl2000;Ada;pl2000;unknown;Persistent bastard, aren't you?;А ты упертый, да?;Какой же ты настойчивый мерзавец, правда?
+CONV431_0010_pl2000;Ada;pl2000;unknown;Come on, Ada...this is it!;Ну же, Ада... Время на исходе!;Давай же, Ада... вот оно!
+CONV432_0010_pl2000;Ada;pl2000;unknown;That bitch knows what she's doing...;Эта стерва знает, что делает...;Эта сучка знает, что делает...
+CONV591_0010_pl0000;Leon;pl0000;unknown;Where'd she go?;Куда она пропала?;Куда она делась?
+CONV434_0010_pl0000;Leon;pl0000;unknown;That's a pleasant smell...;Какой приятный запах...;Какой приятный запах...
+CONV435_0010_pl0000;Leon;pl0000;unknown;Argh... Shit!;Ох... Твою мать!;Аааа... Черт!
+CONV439_0010_pl0000;Leon;pl0000;unknown;Can't...breathe...;Трудно... дышать...;Не могу... дышать...
+CONV440_0010_pl0000;Leon;pl0000;unknown;Need this...toxin...out...;Нужно... вывести... токсин...;Нужно вывести этот... токсин...
+CONV438_0010_pl0000;Leon;pl0000;unknown;A cable car...interesting.;Фуникулер... Интересно.;Канатная дорога... интересно.
+CONV442_0010_pl0000;Leon;pl0000;unknown;I'm coming, Ada.;Я иду, Ада.;Я иду, Ада.
+CONV445_0010_pl0000;Leon;pl0000;unknown;Oh my god...this is getting worse!;О боже... Все хуже и хуже!;Боже мой... становится всё хуже!
+CONV446_0010_pl0000;Leon;pl0000;unknown;What the hell was that!?;Это еще что за хреновина?;Что это, чёрт возьми, было?!
+CONV447_0010_pl0000;Leon;pl0000;unknown;Come on...!;Ну давай!..;Ну давай же...!
+CONV447_0020_pl0000;Leon;pl0000;unknown;Damn.;Черт.;Проклятие.
+CONV448_0010_pl0000;Leon;pl0000;unknown;OK...almost there, Ada.;Готово... Я уже близко, Ада.;Ладно... почти получилось, Ада.
+CONV451_0010_pl0000;Leon;pl0000;unknown;Not good!;Плохо дело!;Не хорошо!
+CONV592_0010_pl0000;Leon;pl0000;unknown;It's still alive!?;Эта тварь еще жива?!;Оно всё ещё живо!?
+CONV453_0010_pl0000;Leon;pl0000;unknown;Now I got you!;Ну теперь держись!;Теперь я тебя понял!
+CONV454_0010_pl0000;Leon;pl0000;unknown;Let's do this!;Сейчас ты у меня получишь!;Давайте начнём!
+CONV455_0010_pl0000;Leon;pl0000;unknown;Gotta be another way...!;Должен быть другой способ!..;Должен быть другой способ...!
+CONV593_0010_pl0000;Leon;pl0000;unknown;Bet I can use the crane...;Думаю, кран может помочь...;Наверняка я смогу воспользоваться краном...
+CONV457_0010_pl0000;Leon;pl0000;unknown;Let's hope that's the last of him.;Надеюсь, теперь с ним покончено.;Будем надеяться, что это последний раз, когда он появляется.
+CONV554_0010_pl2000;Ada;pl2000;unknown;That should take us where we need to go.;Так, а вот и наш транспорт.;Это должно привести нас туда, куда нам нужно.
+CONV401_0010_pl2000;Ada;pl2000;unknown;Here we are.;Ну вот.;Вот мы и здесь.
+CONV487_0010_pl0000;Leon;pl0000;unknown;OK... I wonder where the G-Virus is?;Так... Интересно, где Г-вирус?;Ладно... интересно, где же G-вирус?
+CONV489_0010_pl0000;Leon;pl0000;unknown;This might come in handy.;Может пригодиться.;Это может пригодиться.
+CONV490_0010_pl0000;Leon;pl0000;unknown;G-Virus is in the West Area... Got it.;Г-вирус в западном крыле... Ясно.;Вирус G находится в западном районе... Понятно.
+CONV596_0010_pl0000;Leon;pl0000;unknown;Jesus... What happened here?;Боже... Что тут случилось?;Иисус... Что здесь произошло?
+CONV492_0010_pl0000;Leon;pl0000;unknown;That did the trick.;Сработало.;Это сработало.
+CONV493_0010_pl0000;Leon;pl0000;unknown;Shit. Him again!?;Черт. Опять он?!;Черт. Опять он?!
+CONV495_0010_pl0000;Leon;pl0000;unknown;Hopefully the G sample's up here...;Надеюсь, Г-образец где-то тут...;Надеюсь, образец G здесь есть...
+CONV496_0010_pl0000;Leon;pl0000;unknown;So those were G samples?;Значит, это были Г-образцы?;Значит, это были образцы G?
+CONV497_0010_pl0000;Leon;pl0000;unknown;Alright, now back to Ada.;Ладно, пора возвращаться к Аде.;Хорошо, теперь вернёмся к Аде.
+CONV500_0010_pl0000;Leon;pl0000;unknown;Uh... Is this a fucking joke?;Это что, мать вашу, шутка?;Э-э... Это что, блять, шутка?
+CONV501_0010_pl0000;Leon;pl0000;unknown;What is it with this thing!?;Да что это за хрень такая?!;Что это за штука такая?!
+CONV503_0010_pl0000;Leon;pl0000;unknown;Uh-oh... Not good!;Ой-ой... Плохо дело!;Ой-ой... Нехорошо!
+CONV506_0010_pl0000;Leon;pl0000;unknown;Where did this thing come from!?;Откуда эта штука здесь взялась?!;Откуда это взялось?!
+CONV507_0010_pl0000;Leon;pl0000;unknown;You got a problem with death!?;Сдохни уже наконец!;У тебя проблемы со смертью?!
+CONV509_0010_pl0000;Leon;pl0000;unknown;Let's finish this, asshole!;Пора с тобой кончать, засранец!;Давай покончим с этим, придурок!
+CONV510_0010_pl0000;Leon;pl0000;unknown;C'mon! Want some more!?;Ну давай! Хочешь еще?!;Давай! Хочешь ещё?!
+CONV511_0010_pl0000;Leon;pl0000;unknown;Christ, just die already!;Да сдохни ты уже!;Боже, умри уже!
+EV030_0030_pl0000;Leon;pl0000;unknown;Officer, you need help?;Офицер, вам помочь?;Офицер, вам нужна помощь?
+EV030_0050_pl0000;Leon;pl0000;unknown;Hey, hey! Get off him, right now!;Эй, эй! А ну слезь с него!;Эй, эй! Слезь с него прямо сейчас!
+EV030_0060_pl0000;Leon;pl0000;unknown;What the fuck...!?;Что за хрень?..;Что за хрень...!?
+EV050_0020_pl0000;Leon;pl0000;unknown;Get down!;Ложись!;Пригнись!
+EV050_0040_pl0000;Leon;pl0000;unknown;You alright?;Ты в порядке?;Ты в порядке?
+EV050_0050_pl0000;Leon;pl0000;unknown;You can thank me later, when we're safe.;Поблагодаришь, когда выберемся.;Поблагодаришь меня позже, когда мы будем в безопасности.
+EV050_0075_pl0000;Leon;pl0000;unknown;Come on!;В машину!;Ну давай же!
+EV050_0080_pl0000;Leon;pl0000;unknown;Get in!;Садись!;Залезай!
+EV050_0090_pl0000;Leon;pl0000;unknown;Hold on!;Держись!;Подожди!
+EV050_0110_pl0000;Leon;pl0000;unknown;I don't know... Hopefully, they'll have some answers at the police station.;Не знаю... Надеюсь, в участке нам что-нибудь объяснят.;Я не знаю... Надеюсь, в полицейском участке у них будут ответы.
+EV050_0140_pl0000;Leon;pl0000;unknown;Yeah, Leon Kennedy. You are...?;Да, Леон Кеннеди. А ты...;Да, Леон Кеннеди. А вы кто...?
+EV050_0160_pl0000;Leon;pl0000;unknown;Live around here?;Живешь здесь?;Живете неподалеку?
+EV050_0180_pl0000;Leon;pl0000;unknown;Well, it's a good thing we found each other.;Что ж, хорошо, что мы встретились.;Что ж, хорошо, что мы нашли друг друга.
+EV050_0181_pl0000;Leon;pl0000;unknown;I don't know what to expect anymore...;Уже не знаю, чего ожидать...;Я уже не знаю, чего ожидать...
+EV050_2030_pl0000;Leon;pl0000;unknown;We gotta get out of here!;Надо выбираться отсюда!;Нам нужно отсюда убираться!
+EV050_2100_pl0000;Leon;pl0000;unknown;Hold on.;Держись.;Подожди.
+EV051_0050_pl0000;Leon;pl0000;unknown;The police station's not much farther. They'll know something.;Участок уже недалеко. Они точно в курсе.;Полицейский участок находится совсем недалеко. Они наверняка что-то знают.
+EV051_0070_pl0000;Leon;pl0000;unknown;No. There's survivors. It's a big city...there has to be.;Есть. Выжившие есть. Это большой город... Должны быть...;Нет. Есть выжившие. Это большой город... они должны быть.
+EV051_0080_pl0000;Leon;pl0000;unknown;Looks like we're walking from here.;Похоже, дальше идем пешком.;Похоже, отсюда нам придётся идти пешком.
+EV051_0100_pl0000;Leon;pl0000;unknown;Yeah, good call.;Согласен.;Да, хорошее замечание.
+EV051_0102_pl0000;Leon;pl0000;unknown;Jesus Christ!;Боже мой!;Иисус Христос!
+EV051_0130_pl0000;Leon;pl0000;unknown;Claire, get out! Get out NOW!;Клэр, на выход! БЫСТРО!;Клэр, уходи! Уходи НЕМЕДЛЕННО!
+EV051_0156_pl0000;Leon;pl0000;unknown;Oh, no...;О нет...;О, нет...
+EV051_0160_pl0000;Leon;pl0000;unknown;CLAIRE!;КЛЭР!;КЛЭР!
+EV051_0170_pl0000;Leon;pl0000;unknown;CLAIRE, YOU OK!?;Клэр, ты цела?!;Клэр, ты в порядке?!
+EV051_0200_pl0000;Leon;pl0000;unknown;I CAN'T STAY HERE! IT'S NOT SAFE!;Надо бежать! Здесь опасно!;Я не могу здесь оставаться! Здесь небезопасно!
+EV051_0220_pl0000;Leon;pl0000;unknown;I'LL BE THERE!;Хорошо!;Я БУДУ ТАМ!
+EV100_0010_pl0000;Leon;pl0000;unknown;There has to be someone here...;Здесь же должен быть хоть кто-нибудь...;Здесь наверняка кто-то есть...
+EV100_0020_pl0000;Leon;pl0000;unknown;Not good.;Плохо дело.;Не хорошо.
+EV100_0060_pl0000;Leon;pl0000;unknown;I gotta find that guy.;Я должен ему помочь.;Мне нужно найти этого парня.
+EV110_0010_pl0000;Leon;pl0000;unknown;Does anyone know what started this?;Кто-нибудь знает, из-за чего все началось?;Кто-нибудь знает, с чего всё началось?
+EV110_0040_pl0000;Leon;pl0000;unknown;Yeah...well, I was supposed to start last week and I got a call to stay away.;Да... Я должен был начать еще на прошлой неделе, но мне позвонили и сказали не приезжать.;Да... я должен был начать на прошлой неделе, но мне позвонили и попросили держаться подальше.
+EV110_0050_pl0000;Leon;pl0000;unknown;I wish I'd come here sooner.;Уже жалею, что не приехал раньше.;Жаль, что я не приехал сюда раньше.
+EV110_0070_pl0000;Leon;pl0000;unknown;OK, Lieutenant, I'm ready.;Ладно. Я готов, лейтенант.;Хорошо, лейтенант, я готов.
+EV110_0100_pl0000;Leon;pl0000;unknown;This is good news. We can get you to a hospital.;Хорошие новости. Мы можем доставить вас в больницу.;Это хорошая новость. Мы можем доставить вас в больницу.
+EV110_0120_pl0000;Leon;pl0000;unknown;Lieutenant, I'm not just gonna leave you here—;Лейтенант, я не могу просто бросить вас здесь...;Лейтенант, я не собираюсь просто так оставить вас здесь…
+EV110_0160_pl0000;Leon;pl0000;unknown;I can't take—;Но я не могу...;Я не могу это вынести…
+EV110_0200_pl0000;Leon;pl0000;unknown;Yes, sir.;Да, сэр.;Да, сэр.
+EV140_0010_pl0000;Leon;pl0000;unknown;WHOA...!;ОГО!..;Ух ты...!
+EV140_0012_pl0000;Leon;pl0000;unknown;Oh no...;О нет...;О, нет...
+EV140_0016_pl0000;Leon;pl0000;unknown;--Ugh…;Ох...;--Фу…
+EV140_0030_pl0000;Leon;pl0000;unknown;CLAIRE!;Клэр!;КЛЭР!
+EV140_0040_pl0000;Leon;pl0000;unknown;HOLD ON! I'LL BE RIGHT THERE!;Подожди меня! Я сейчас!;ПОДОЖДИТЕ! Я СЕЙЧАС ЖЕ ПРИБУДУ!
+EV140_0050_pl0000;Leon;pl0000;unknown;Claire... It is so nice to see you.;Клэр... Как же я рад тебя видеть.;Клэр... Как приятно тебя видеть.
+EV140_0056_pl0000;Leon;pl0000;unknown;Yeah...I'm in one piece.;Да... я в порядке.;Да... я цел и невредим.
+EV140_0070_pl0000;Leon;pl0000;unknown;Unfortunately, no... But, how are you doing?;К сожалению... Ну да ладно, ты-то как?;К сожалению, нет... Но как у вас дела?
+EV140_0090_pl0000;Leon;pl0000;unknown;That's good. Any luck with your brother?;Дело хорошее. Как с братом, есть успехи?;Это хорошо. Есть какие-нибудь новости о вашем брате?
+EV140_0110_pl0000;Leon;pl0000;unknown;Claire, don't lose hope... I'm sure we're gonna find him—;Не сдавайся, Клэр. Я уверен, мы найдем его...;Клэр, не теряй надежду... Я уверена, мы его найдем.
+EV140_0120_pl0000;Leon;pl0000;unknown;Dammit. You know what that means...;Черт. Ты ведь знаешь, что сейчас будет...;Черт возьми. Вы знаете, что это значит...
+EV140_0140_pl0000;Leon;pl0000;unknown;Claire, I think you should go.;Клэр, тебе надо уходить.;Клэр, я думаю, тебе стоит пойти.
+EV140_0170_pl0000;Leon;pl0000;unknown;Claire, you need to go—NOW!;Клэр, уходи, прямо сейчас!;Клэр, тебе нужно идти — НЕМЕДЛЕННО!
+EV140_2021_pl0000;Leon;pl0000;unknown;CLAIRE!?;Клэр?!;КЛЭР!?
+EV140_2042_pl0000;Leon;pl0000;unknown;Come on...;Давай же...;Ну давай же...
+EV140_2046_pl0000;Leon;pl0000;unknown;Are you alright? Police chopper... It just, came out of nowhere...;Ты в порядке? Полицейский вертолет... Просто появился из ниоткуда...;Вы в порядке? Полицейский вертолет... Он просто появился из ниоткуда...
+EV140_2060_pl0000;Leon;pl0000;unknown;I take it you don't have the key...;Я так понимаю, ключа у тебя нет...;Полагаю, у вас нет ключа...
+EV140_2080_pl0000;Leon;pl0000;unknown;I am...hanging in there.;Я... пока держусь.;Я... держусь.
+EV140_2100_pl0000;Leon;pl0000;unknown;Yeah. You find your brother?;И не говори. Нашла своего брата?;Да. Ты нашёл своего брата?
+EV140_2150_pl0000;Leon;pl0000;unknown;Don't worry about me. Just...get yourself to safety.;Не волнуйся за меня. Главное, найди надежное укрытие.;Не беспокойся обо мне. Просто... доберись до безопасного места.
+EV140_2180_pl0000;Leon;pl0000;unknown;We're gonna make it. Both of us.;Мы выживем. Ты и я.;У нас всё получится. У нас обоих.
+EV250_0010_pl0000;Leon;pl0000;unknown;Damn. Need a key card...;Черт. Нужна ключ-карта.;Черт. Нужна карта-ключ...
+EV250_0014_pl0000;Leon;pl0000;unknown;You gotta be kidding me...;Да ладно?!;Вы что, шутите?..
+EV250_0016_pl0000;Leon;pl0000;unknown;Agh!;А-а!;Ах!
+EV250_0020_pl0000;Leon;pl0000;unknown;Get off of me!;Отойди от меня!;Слезь с меня!
+EV250_0030_pl2000;Ada;pl2000;unknown;Hey.;Эй.;Привет.
+EV250_0035_pl0000;Leon;pl0000;unknown;Who is that?;Кто это?;Кто это?
+EV250_0036_pl2000;Ada;pl2000;unknown;Stay sharp.;Будь настороже.;Будьте начеку.
+EV250_0040_pl2000;Ada;pl2000;unknown;Lower it.;Опусти оружие.;Опустите его.
+EV250_0050_pl2000;Ada;pl2000;unknown;FBI.;ФБР.;ФБР.
+EV250_0060_pl0000;Leon;pl0000;unknown;Sorry... Thank you—;Прошу прощения. Спасибо...;Извините... Спасибо.
+EV250_0061_pl0000;Leon;pl0000;unknown;For your help.;За помощь.;Спасибо за помощь.
+EV250_0070_pl2000;Ada;pl2000;unknown;Surprised you made it this far.;Не ожидала, что вы заберетесь так далеко.;Удивлён, что вы дошли до этого момента.
+EV250_0080_pl0000;Leon;pl0000;unknown;FBI, huh? What's going on here?;ФБР, значит? И что тут происходит?;ФБР, да? Что здесь происходит?
+EV250_0090_pl2000;Ada;pl2000;unknown;Sorry. That information's classified.;Не могу сказать. Информация засекречена.;Извините. Эта информация засекречена.
+EV250_0100_pl0000;Leon;pl0000;unknown;Where are you going?;Вы куда?;Куда ты идешь?
+EV250_0110_pl2000;Ada;pl2000;unknown;Do yourself a favor: stop asking questions and get the hell out of here.;Сделайте себе одолжение: перестаньте задавать вопросы и убирайтесь отсюда.;Сделайте себе одолжение: перестаньте задавать вопросы и убирайтесь отсюда к черту.
+EV260_0006_pl0000;Leon;pl0000;unknown;Hey.;Привет.;Привет.
+EV260_0030_pl0000;Leon;pl0000;unknown;You been here long?;Ты тут долго пробыл?;Вы здесь давно?
+EV260_0036_pl0000;Leon;pl0000;unknown;No, no, there's a few of us...;Да, с нами еще несколько человек...;Нет, нет, нас несколько человек...
+EV260_0060_pl0000;Leon;pl0000;unknown;Irons...? You mean Chief Irons? Is he still around?;Айронса?.. Шефа Айронса? Он где-то здесь?;Айронс...? Вы имеете в виду шефа Айронса? Он еще здесь?
+EV260_0075_pl0000;Leon;pl0000;unknown;What do you mean by that?;Ты о чем?;Что вы имеете в виду?
+EV260_0090_pl0000;Leon;pl0000;unknown;I'm sure he had a good reason.;Думаю, у него были на то причины.;Уверен, у него была веская причина.
+EV260_0140_pl0000;Leon;pl0000;unknown;Sorry... I can't do that. I have to talk to the chief first.;Извини... не могу. Сначала нужно поговорить с шефом.;Извините... Я не могу этого сделать. Сначала мне нужно поговорить с начальником.
+EV260_0170_pl0000;Leon;pl0000;unknown;What—what's coming?;Что? Что начинается?;Что... что нас ждёт?
+EV260_0222_pl0000;Leon;pl0000;unknown;Oh, my god...;О боже...;Боже мой...
+EV260_0226_pl0000;Leon;pl0000;unknown;Who is that!?;Кто это?!;Кто это!?
+EV260_0230_pl2000;Ada;pl2000;unknown;It's just me, so you can put that thing away.;Это я, не паникуй. И пушку убери.;Здесь только я, так что можете убрать эту штуку.
+EV260_0240_pl0000;Leon;pl0000;unknown;I don't even know what happened— It just...happened so quick.;Я даже не понял, что произошло... Так быстро...;Я даже не знаю, что произошло — это просто... случилось так быстро.
+EV260_0250_pl2000;Ada;pl2000;unknown;I told you to get out of here.;Я предупреждала, что надо убираться отсюда.;Я же тебе сказал убираться отсюда.
+EV260_0260_pl2000;Ada;pl2000;unknown;You wouldn't want to end up like Ben, would you?;Ты же не хочешь закончить, как Бен, правда?;Вы ведь не хотели бы закончить так, как Бен, правда?
+EV260_0270_pl0000;Leon;pl0000;unknown;You knew him?;Вы знакомы?;Вы его знали?
+EV260_0280_pl2000;Ada;pl2000;unknown;He was an informant. Had information of use to my investigation.;Он был моим информатором. Помог мне в расследовании.;Он был информатором. Обладал информацией, полезной для моего расследования.
+EV260_0290_pl0000;Leon;pl0000;unknown;So what he said was true?;Значит, он говорил правду?;Значит, то, что он сказал, было правдой?
+EV260_0300_pl0000;Leon;pl0000;unknown;Hey, you can't keep walking away from me!;Эй! Хватит уже молча от меня уходить!;Эй, ты не можешь продолжать от меня уходить!
+EV260_0302_pl0000;Leon;pl0000;unknown;I don't even know your name!;Я даже имени вышего не знаю!;Я даже не знаю, как тебя зовут!
+EV260_0306_pl0000;Leon;pl0000;unknown;...I'm Leon Kennedy.;...Меня зовут Леон Кеннеди.;...Я Леон Кеннеди.
+EV260_0310_pl2000;Ada;pl2000;unknown;Find a way out, Leon. Before it's too late. ...Then we'll talk.;Найди выход отсюда, Леон. Пока не поздно. Потом поговорим.;Найди выход, Леон. Пока не поздно. ...Тогда поговорим.
+EV260_0315_pl2000;Ada;pl2000;unknown;Name's Ada.;Я — Ада.;Меня зовут Ада.
+EV260_0320_pl0000;Leon;pl0000;unknown;Well, I guess the deal's on.;Уговор есть уговор.;Что ж, похоже, сделка состоялась.
+EV330_0030_pl0000;Leon;pl0000;unknown;Ada!?;...Ада!?;Ада!?
+EV330_0040_pl2000;Ada;pl2000;unknown;This is getting old...;Мне начинает надоедать.;Это уже надоело...
+EV330_0050_pl2000;Ada;pl2000;unknown;Saving your ass—that's twice.;Второй раз подряд спасаю твою задницу.;Спасти свою шкуру — это уже вдвойне.
+EV330_0060_pl0000;Leon;pl0000;unknown;I didn't realize you were keeping score.;А ты что, считаешь?;Я не знал, что вы ведёте счёт.
+EV330_0070_pl2000;Ada;pl2000;unknown;Look, this isn't a game!;Слушай, это не игра!;Смотрите, это не игра!
+EV330_0075_pl0000;Leon;pl0000;unknown;You gotta be kidding me.;Да ты что.;Вы что, шутите?
+EV330_0080_pl2000;Ada;pl2000;unknown;Nothing dies down here.;Здесь, под землей, ничего не умирает навсегда.;Здесь ничего не умирает.
+EV330_0090_pl2000;Ada;pl2000;unknown;"(offscreen) ""...so,""";(за границей экрана) «…Итак».;"(за кадром) ""...так вот,"""
+EV330_0100_pl2000;Ada;pl2000;unknown;I take it you have the key card?;Я так понимаю, у тебя есть ключ.;Я так понимаю, у вас есть ключ-карта?
+EV330_0110_pl0000;Leon;pl0000;unknown;Yeah, and this...;Ага... И вот...;Да, и вот это...
+EV330_0120_pl0000;Leon;pl0000;unknown;I was hoping you could explain what's on it.;Я надеялся, ты сможешь объяснить, о чем здесь говорится.;Я надеялся, вы сможете объяснить, что на нём изображено.
+EV330_0130_pl2000;Ada;pl2000;unknown;Maybe... After I hear it.;Возможно... Мне нужно ее послушать.;Возможно... После того, как я это услышу.
+EV330_0140_pl2000;Ada;pl2000;unknown;Let's get out of here.;Давай выбираться отсюда.;Давайте убираться отсюда.
+EV410_0020_pl0000;Leon;pl0000;unknown;I'm not going to hurt you—;Я не причиню вам вреда...;Я не собираюсь причинять тебе вреда.
+EV410_0040_pl0000;Leon;pl0000;unknown;I'm just passing through. I'm going to ask you to lower that weapon.;Я просто проходил мимо. Пожалуйста, опустите оружие.;Я просто проездом. Я попрошу вас опустить оружие.
+EV410_0070_pl0000;Leon;pl0000;unknown;I think your daughter needs help, sir.;Думаю, вашей дочери нужна помощь, сэр.;Думаю, вашей дочери нужна помощь, сэр.
+EV410_0090_pl2000;Ada;pl2000;unknown;Drop it!;Бросай!;Бросьте это!
+EV410_0110_pl2000;Ada;pl2000;unknown;Step aside. We need to terminate her before she turns.;Отойди. Надо прикончить ее, пока не стала монстром.;Отойдите в сторону. Нам нужно её уничтожить, прежде чем она превратится в зомби.
+EV410_0130_pl0000;Leon;pl0000;unknown;Ada... Just let them be.;Ада... Оставь их.;Ада... Просто оставь их в покое.
+EV410_0250_pl0000;Leon;pl0000;unknown;You know, it's one thing to keep the truth from me!;Ладно, одно дело — скрывать правду от меня!;Знаешь, одно дело скрывать от меня правду!
+EV410_0260_pl0000;Leon;pl0000;unknown;...But why him?;...Но от него-то зачем?;...Но почему именно он?
+EV410_0270_pl0000;Leon;pl0000;unknown;I want to find out what's happening here. And stop whoever's behind it.;Я хочу понять, что тут творится. И остановить того, кто за этим стоит.;Я хочу выяснить, что здесь происходит. И остановить того, кто за этим стоит.
+EV410_0280_pl0000;Leon;pl0000;unknown;Helping people like them... that's why I joined the force.;Помогать людям вроде него... Для этого я пошел в полицию.;Помогать таким людям... вот почему я пошел служить в полицию.
+EV410_0290_pl2000;Ada;pl2000;unknown;My mission is to take down Umbrella's entire operation. We may not make it out.;Моя задача — сорвать все планы Umbrella. Мы можем погибнуть.;Моя миссия — уничтожить всю структуру корпорации Umbrella. Возможно, нам не удастся выбраться.
+EV410_0300_pl0000;Leon;pl0000;unknown;Whatever it takes to save this city...count me in.;Если это нужно для спасения города... я с тобой.;Что бы ни потребовалось для спасения этого города... я в деле.
+EV530_0020_pl0000;Leon;pl0000;unknown;Identify yourself!;Назовите себя!;Представьтесь!
+EV530_0030_pl2000;Ada;pl2000;unknown;Annette Birkin.;Аннет Биркин.;Аннет Биркин.
+EV530_0040_pl0000;Leon;pl0000;unknown;She's who we're looking for?;Это ее мы ищем?;Это та, кого мы ищем?
+EV530_0070_pl2000;Ada;pl2000;unknown;We're here for the G-Virus!;Мы здесь ради Г-вируса!;Мы здесь ради G-вируса!
+EV530_0090_pl2000;Ada;pl2000;unknown;I'm warning you, doctor!;Не мешайте, доктор!;Я вас предупреждаю, доктор!
+EV530_0096_pl0000;Leon;pl0000;unknown;Hey!;Эй!;Привет!
+EV530_0100_pl2000;Ada;pl2000;unknown;STOP!;СТОЙ!;ОСТАНАВЛИВАТЬСЯ!
+EV530_0130_pl2000;Ada;pl2000;unknown;Didn't expect that from a scientist.;Не ожидала такого от ученого.;Не ожидал такого от учёного.
+EV530_0140_pl2000;Ada;pl2000;unknown;Leon...;Леон...;Леон...
+EV530_0150_pl0000;Leon;pl0000;unknown;Forget about me... Just go... Stop her before she gets away...;Оставь меня... Иди... Останови ее, пока не сбежала...;Забудь обо мне... Просто уходи... Останови её, пока она не сбежала...
+EV530_0170_pl2000;Ada;pl2000;unknown;I'm right outside the facility, in pursuit of Annette.;Я у здания фабрики, преследую Аннет.;Я нахожусь прямо у входа в здание, преследуя Аннет.
+EV530_0190_pl2000;Ada;pl2000;unknown;If it's not on her, it must be in the NEST.;Раз у нее его нет, цель в «Гнезде».;Если это не у неё, значит, это в NEST.
+EV530_0210_pl2000;Ada;pl2000;unknown;Once it's in hand, I'll call for extraction.;Получим медальон, и запрошу эвакуацию.;Как только оно окажется у меня на руках, я вызову службу по его извлечению.
+EV580_0010_pl2000;Ada;pl2000;unknown;Enough with this cat and mouse game.;Хватит играть в кошки-мышки.;Хватит уже этой игры в кошки-мышки.
+EV580_0030_pl2000;Ada;pl2000;unknown;Tell me: Is your husband still alive?;Скажите, ваш муж еще жив?;Скажите: ваш муж еще жив?
+EV580_0040_pl2000;Ada;pl2000;unknown;Or did you kill him, so you could take credit for G?;Или вы убили его, чтобы получить лавры за Г-вирус?;Или ты убил его, чтобы присвоить себе заслугу за дело G?
+EV580_0070_pl2000;Ada;pl2000;unknown;If you don't cooperate, I'll get a sample from the NEST.;Если вы не будете сотрудничать — возьму образец из «NEST».;Если вы не будете сотрудничать, я возьму образец из NEST.
+EV580_0110_pl2000;Ada;pl2000;unknown;Where's Leon when I need him...?;Где Леон, когда он так нужен?..;Где же Леон, когда он мне так нужен...?
+EV680_0005_pl0000;Leon;pl0000;unknown;Come on...;Ну давай...;Ну давай же...
+EV680_0010_pl0000;Leon;pl0000;unknown;ADA!?;АДА?!;АДА!?
+EV680_0020_pl0000;Leon;pl0000;unknown;ADA, WHERE ARE YOU!?;Ада, ты где?!;Ада, где ты?!
+EV680_0030_pl2000;Ada;pl2000;unknown;OVER HERE!;Сюда!;СЮДА!
+EV680_0040_pl0000;Leon;pl0000;unknown;I was getting worried there for a sec...;Я уж было начал беспокоиться...;Я на секунду забеспокоился...
+EV680_0050_pl2000;Ada;pl2000;unknown;I can't get it out.;Не могу вытащить.;Я не могу это вытащить.
+EV680_0060_pl0000;Leon;pl0000;unknown;I don't know if I should, uh...;Не знаю, стоит ли, ну...;Я не знаю, стоит ли мне, э-э...
+EV680_0070_pl2000;Ada;pl2000;unknown;Just do it. I can't walk like this.;Вытаскивай! Я не смогу ходить с этой штукой.;Просто сделай это. Я не могу так ходить.
+EV680_0080_pl0000;Leon;pl0000;unknown;OK... It's gonna hurt.;Хорошо... Но будет больно.;Ладно... Будет больно.
+EV680_0100_pl0000;Leon;pl0000;unknown;Hold on...;Держись...;Подожди...
+EV680_0110_pl2000;Ada;pl2000;unknown;I can do it myself.;Дальше я сама справлюсь.;Я могу сделать это сам.
+EV680_0115_pl0000;Leon;pl0000;unknown;Just...relax, OK?;Успокойся... Все в порядке.;Просто... расслабься, хорошо?
+EV680_0130_pl0000;Leon;pl0000;unknown;So...what do we do now?;Ну... Что теперь?;Итак... что же нам теперь делать?
+EV680_0140_pl2000;Ada;pl2000;unknown;Get yourself out of here. While you still can.;Уходи отсюда. Пока еще можешь.;Убирайся отсюда. Пока ещё можешь.
+EV680_0150_pl0000;Leon;pl0000;unknown;I'm not just going to leave you. Not like this.;Я тебя не оставлю. Тем более в таком состоянии.;Я не собираюсь просто так тебя бросить. Не вот так.
+EV680_0160_pl2000;Ada;pl2000;unknown;You don't understand. The situation's worse than I thought.;Ты не понимаешь. Все хуже, чем я предполагала.;Вы не понимаете. Ситуация хуже, чем я думал.
+EV680_0170_pl0000;Leon;pl0000;unknown;You're not getting rid of me that easy...;Тебе от меня так просто не отделаться...;От меня так просто не избавишься...
+EV680_0180_pl0000;Leon;pl0000;unknown;You protected me. Now it's my turn.;Ты спасла меня. Теперь моя очередь.;Ты защитил меня. Теперь моя очередь.
+EV680_0190_pl2000;Ada;pl2000;unknown;Didn't realize we were keeping score...;Вот как, услуга за услугу?..;Я и не подозревал, что мы ведём счёт...
+EV680_0200_pl0000;Leon;pl0000;unknown;Grab my shoulder.;Облокотись на меня.;Схвати меня за плечо.
+EV680_0210_pl2000;Ada;pl2000;unknown;Don't push it, rookie.;Так, погоди, погоди пока.;Не перегибай палку, новичок.
+EV680_0220_pl0000;Leon;pl0000;unknown;OK... Just trying to help.;Ладно... Я просто хотел помочь.;Хорошо... Просто пытаюсь помочь.
+EV680_0225_pl0000;Leon;pl0000;unknown;Watch your step.;Осторожнее.;Осторожно, не споткнитесь.
+EV680_0230_pl2000;Ada;pl2000;unknown;You want to help? We have to get to the NEST.;Хочешь помочь? Нужно добраться до NEST.;Хотите помочь? Нам нужно добраться до NEST.
+EV680_0240_pl0000;Leon;pl0000;unknown;NEST?;NEST?;ГНЕЗДО?
+EV680_0250_pl2000;Ada;pl2000;unknown;Umbrella's lab. Right beneath us.;Лаборатории Umbrella. Она прямо под нами.;Лаборатория корпорации «Амбрелла». Прямо под нами.
+EV680_0260_pl2000;Ada;pl2000;unknown;Annette let it slip. That's where the virus samples are.;Аннет проболталась. Там находятся образцы вируса.;Аннетт проговорилась. Там находятся образцы вируса.
+EV680_0265_pl2000;Ada;pl2000;unknown;You up for this?;Ну что, поможешь?;Вы готовы к этому?
+EV680_0270_pl0000;Leon;pl0000;unknown;Think I can fit it in my schedule.;Думаю, смогу выкроить время.;Думаю, я смогу это вписать в свой график.
+EV680_0280_pl2000;Ada;pl2000;unknown;Come on, we got work to do.;Тогда идем, за работу.;Давай, у нас есть работа.
+EV680_0290_pl0000;Leon;pl0000;unknown;Yes, ma'am.;Как скажете, мэм.;Да, мэм.
+EV700_0010_pl0000;Leon;pl0000;unknown;You know what I was thinking?;Знаешь, что я думаю?;Знаете, о чём я тогда думал?
+EV700_0020_pl0000;Leon;pl0000;unknown;I can't wait for the FBI to raid Umbrella headquarters and take those bastards to justice.;Жду не дождусь, когда ФБР заявится в штаб-квартиру Umbrella и заставит ублюдков заплатить за все.;Я с нетерпением жду, когда ФБР проведет рейд в штаб-квартиру Umbrella и привлечет этих ублюдков к ответственности.
+EV700_0030_pl2000;Ada;pl2000;unknown;I agree...but to be clear, you're not working in official capacity.;Я тоже... но давай начистоту: у тебя нет официальных полномочий.;Согласен... но, чтобы было ясно, вы не работаете в официальном качестве.
+EV700_0040_pl2000;Ada;pl2000;unknown;This is a federal case.;А это федеральное расследование.;Это дело рассматривается на федеральном уровне.
+EV700_0050_pl2000;Ada;pl2000;unknown;Once we get the G-Virus, I'm back on my own.;Когда получим Г-вирус, каждый пойдет своей дорогой.;Как только мы подхватим G-вирус, я снова останусь один.
+EV700_0060_pl2000;Ada;pl2000;unknown;Hey, Leon... Trust me?;Эй, Леон... Ты мне доверяешь?;Эй, Леон... Поверь мне?
+EV700_0070_pl0000;Leon;pl0000;unknown;You trust me?;А ты мне доверяешь?;Ты мне доверяешь?
+EV700_0080_pl2000;Ada;pl2000;unknown;Honestly... If I didn't you'd probably be dead.;Сказать по правде... Если бы не доверяла, ты был бы уже мертв.;Честно говоря... Если бы я этого не сделал, ты бы, наверное, был мертв.
+EV700_0085_pl2000;Ada;pl2000;unknown;Right...;Ясно...;Верно...
+EV700_0090_pl2000;Ada;pl2000;unknown;Look, I thought I might need your help...and I was right.;Слушай, я думала, что мне понадобится твоя помощь... и была права.;Послушай, я подумал, что мне может понадобиться твоя помощь... и я оказался прав.
+EV700_0100_pl2000;Ada;pl2000;unknown;If you can secure the G-Virus, I can make sure what happened in Raccoon City never happens again.;Если ты добудешь Г-вирус, я сделаю так, что история Раккун-Сити никогда не повторится.;Если вы сможете защитить G-вирус, я смогу гарантировать, что то, что произошло в Раккун-Сити, никогда больше не повторится.
+EV700_0127_pl0000;Leon;pl0000;unknown;You said it yourself—it's a federal case.;Ты сама сказала: это федеральное расследование.;Вы сами это сказали — это дело федерального уровня.
+EV700_0120_pl0000;Leon;pl0000;unknown;I don't have the authority—;Я не имею права...;У меня нет полномочий.
+EV700_0130_pl2000;Ada;pl2000;unknown;Leon, look at me.;Леон, посмотри на меня.;Леон, посмотри на меня.
+EV700_0140_pl2000;Ada;pl2000;unknown;I'm a liability now.;Сейчас я обуза.;Теперь я — обуза.
+EV700_0150_pl2000;Ada;pl2000;unknown;If I'm gonna finish this case, you're the last hope I've got.;Если я хочу раскрыть это дело, ты моя последняя надежда.;Если я хочу довести это дело до конца, ты — моя последняя надежда.
+EV700_0170_pl0000;Leon;pl0000;unknown;I'm not just gonna leave you here.;Я не могу просто бросить тебя здесь.;Я не собираюсь просто так тебя здесь оставлять.
+EV700_0180_pl0000;Leon;pl0000;unknown;What if you're attacked, what if you need help—;А если на тебя нападут? Если понадобится помощь?..;А что, если на вас нападут, что, если вам понадобится помощь?
+EV700_0190_pl2000;Ada;pl2000;unknown;I'll be fine. Don't worry about me.;Я не пропаду. Не бойся.;Со мной всё будет в порядке. Не волнуйтесь обо мне.
+EV700_0200_pl2000;Ada;pl2000;unknown;I gotta see this through...;Я не сдамся на полпути...;Я должен довести это до конца...
+EV700_0210_pl2000;Ada;pl2000;unknown;...and I want to see you again.;...и тебя так просто не оставлю.;...и я хочу увидеть тебя снова.
+EV700_0220_pl2000;Ada;pl2000;unknown;I got plenty to live for. Trust me.;Поверь, мне есть ради чего жить.;У меня есть ради чего жить. Поверьте мне.
+EV700_0230_pl2000;Ada;pl2000;unknown;Go.;Иди.;Идти.
+EV700_0240_pl2000;Ada;pl2000;unknown;Please.;Прошу.;Пожалуйста.
+EV700_0250_pl2000;Ada;pl2000;unknown;We don't have much time.;Времени мало.;У нас мало времени.
+EV700_0253_pl2000;Ada;pl2000;unknown;You're gonna need this.;Это тебе пригодится.;Это вам понадобится.
+EV700_0257_pl0000;Leon;pl0000;unknown;OK.;Ладно.;ХОРОШО.
+EV700_0270_pl2000;Ada;pl2000;unknown;I'm counting on you.;Я в тебя верю.;Я на тебя рассчитываю.
+EV700_0280_pl0000;Leon;pl0000;unknown;I know.;Знаю.;Я знаю.
+EV730_0010_pl0000;Leon;pl0000;unknown;You again.;Опять ты.;Опять ты.
+EV730_0040_pl0000;Leon;pl0000;unknown;What the hell's going on!?;Что за хрень тут происходит?!;Что, чёрт возьми, происходит?!
+EV730_0100_pl0000;Leon;pl0000;unknown;"You called this thing ""William."" Why?";Ты назвала эту тварь Уильямом. Почему?;"Вы назвали это существо ""Уильям"". Почему?"
+EV730_0130_pl0000;Leon;pl0000;unknown;You're Umbrella, too.;Ты тоже из Umbrella.;Ты тоже из Umbrella.
+EV730_0140_pl0000;Leon;pl0000;unknown;You're telling me you weren't involved in this?;Хочешь сказать, ты к этому не причастна?;Вы хотите сказать, что вы к этому не имели отношения?
+EV730_0170_pl0000;Leon;pl0000;unknown;Then tell me everything—right from the start.;Расскажи мне обо всем с самого начала.;Тогда расскажи мне всё — с самого начала.
+EV730_0240_pl0000;Leon;pl0000;unknown;So you made this monster?;Это твоих рук дело?;Значит, вы создали этого монстра?
+EV730_0241_pl0000;Leon;pl0000;unknown;It's not my fault...;Я не виновата...;Это не моя вина...
+EV730_0260_pl0000;Leon;pl0000;unknown;You can spin it any way you want.;Играть словами можно сколько угодно.;Вы можете интерпретировать это как угодно.
+EV730_0270_pl0000;Leon;pl0000;unknown;You're still responsible.;Но вы все равно в ответе за все.;Вы по-прежнему несёте ответственность.
+EV730_0330_pl0000;Leon;pl0000;unknown;The hell!?;Какого?!;Что за чертовщина?!
+EV730_0350_pl0000;Leon;pl0000;unknown;What're you doing!?;Что ты задумала?!;Что ты делаешь?!
+EV730_0380_pl0000;Leon;pl0000;unknown;Alright... We end this here!;Ладно... Пора кончать со всем этим!;Итак... На этом мы заканчиваем!
+EV740_0010_pl0000;Leon;pl0000;unknown;Jesus, that looks bad.;Ох, выглядит хреново.;Боже, это выглядит ужасно.
+EV740_0030_pl0000;Leon;pl0000;unknown;Look, about what you said... I don't know how much I believe it, but I'm willing to—;Слушай, насчет того, что ты говорила... Не знаю, стоит ли тебе верить, но я готов...;Послушай, насчет того, что ты сказал... Я не знаю, насколько я в это верю, но я готов...
+EV740_0070_pl0000;Leon;pl0000;unknown;No. It's evidence. It's going to the FBI.;Нет, это же улика. Ее нужно сдать ФБР.;Нет. Это улика. Она будет передана в ФБР.
+EV740_0090_pl0000;Leon;pl0000;unknown;What's that supposed to mean?;О чем ты?;Что это должно означать?
+EV740_0120_pl0000;Leon;pl0000;unknown;That's bullshit.;Чушь собачья.;Это полная чушь.
+EV760_0030_pl0000;Leon;pl0000;unknown;I was just thinking about you.;Я как раз о тебе думал.;Я как раз думал о тебе.
+EV760_0050_pl0000;Leon;pl0000;unknown;Y'know we make a good team, but I gotta ask you something.;Знаешь, мы хорошо сработались. Но у меня есть один вопрос.;Знаешь, мы отличная команда, но я должен тебя кое о чём спросить.
+EV760_0070_pl0000;Leon;pl0000;unknown;Oh, I got it.;О, я со всем справился.;А, я понял.
+EV760_0090_pl0000;Leon;pl0000;unknown;Before we do that...I ran into Annette.;Погоди-ка... Я тут встретил Аннет.;Прежде чем мы это сделаем... я случайно встретил Аннет.
+EV760_0100_pl0000;Leon;pl0000;unknown;She claims you're not FBI.;Она считает, что ты не из ФБР.;Она утверждает, что вы не из ФБР.
+EV760_0130_pl0000;Leon;pl0000;unknown;Because I realized, as much as I wanted to trust you...;Просто до меня дошло, что я очень хотел доверять тебе...;Потому что я поняла, что, как бы мне ни хотелось тебе доверять...
+EV760_0135_pl0000;Leon;pl0000;unknown;I didn't.;Но не доверял.;Я этого не делал.
+EV760_0150_pl0000;Leon;pl0000;unknown;So that's all this was... I was just some pawn to you?;Значит, так все и было... Я для тебя просто пешка?;Так вот и всё... Я был для тебя всего лишь пешкой?
+EV760_0170_pl0000;Leon;pl0000;unknown;And I'm doing mine, so drop that damn gun!;А я свою, так что бросай чертово оружие!;А я свою делаю, так что брось этот чертов пистолет!
+EV760_0180_pl0000;Leon;pl0000;unknown;I'm taking you in.;Ты арестована.;Я тебя принимаю.
+EV760_0213_pl0000;Leon;pl0000;unknown;Then you shoot me, but I don't think you can.;Тогда стреляй. Только у тебя не хватит духу.;Тогда ты меня застрелишь, но я думаю, что у тебя это не получится.
+EV760_0260_pl0000;Leon;pl0000;unknown;Hold on... I think I can...;Держись... Кажется, я могу...;Подождите... Думаю, я смогу...
+EV760_0270_pl0000;Leon;pl0000;unknown;Agh! Shit!;Ох! Дерьмо!;Ах! Черт!
+EV760_0290_pl0000;Leon;pl0000;unknown;Shut up—I've got you!;Заткнись, я тебя держу!;Заткнись — я тебя поймал!
+EV760_0297_pl0000;Leon;pl0000;unknown;Don't do this...;Не делай этого...;Не делайте этого...
+EV760_0310_pl0000;Leon;pl0000;unknown;No!;Нет!;Нет!
+EV890_0005_pl0000;Leon;pl0000;unknown;Gotta get outta here!;Надо выбираться отсюда!;Надо убираться отсюда!
+EV890_0010_pl0000;Leon;pl0000;unknown;I can't believe I actually miss her...;Не думал, что буду по ней скучать...;Не могу поверить, что я по ней скучаю...
+EV890_0012_pl0000;Leon;pl0000;unknown;Hey...;Привет.;Привет...
+EV890_0014_pl0000;Leon;pl0000;unknown;I told you we'd make it, didn't I?;Я же говорил, что мы выживем.;Я же говорил, что у нас всё получится, правда?
+EV890_0016_pl0000;Leon;pl0000;unknown;Who's this?;А это кто?;Кто это?
+EV890_0018_pl0000;Leon;pl0000;unknown;OK.;Понятно.;ХОРОШО.
+EV890_0020_pl0000;Leon;pl0000;unknown;Jesus.;Господи...;Иисус.
+EV890_0040_pl0000;Leon;pl0000;unknown;I don't know...;Не знаю...;Я не знаю...
+EV890_0050_pl0000;Leon;pl0000;unknown;I'll go. You take care of Sherry.;Пойду посмотрю. Ты позаботься о Шерри.;Я пойду. Ты позаботься о Шерри.
+EV890_2061_pl0000;Leon;pl0000;unknown;Claire.;Клэр.;Клэр.
+EV890_2063_pl0000;Leon;pl0000;unknown;We made it...;У нас получилось...;Мы это сделали...
+EV890_2090_pl0000;Leon;pl0000;unknown;I don't know.;Не знаю.;Я не знаю.
+EV900_0054_pl0000;Leon;pl0000;unknown;Fuck you!;Твою мать!;Пошёл ты нахуй!
+EV900_0080_pl0000;Leon;pl0000;unknown;No, we're just, uh... Well, we actually just met...last night?;Нет, мы просто, хм... На самом деле мы встретились... прошлой ночью?;Нет, мы просто... ну, вообще-то мы познакомились... только вчера вечером?
+EV900_0100_pl0000;Leon;pl0000;unknown;Yeah, you have no idea—;Да, это уж точно...;Да, вы даже не представляете —
+EV900_0130_pl0000;Leon;pl0000;unknown;Get Sherry outta here.;Увези Шерри отсюда.;Уберите Шерри отсюда.
+EV900_0155_pl0000;Leon;pl0000;unknown;Well, he was friendly...;Что ж, он был вполне дружелюбен...;Ну, он был дружелюбным...
+EV900_0170_pl0000;Leon;pl0000;unknown;I don't know. But if it's not, we'll stop it. Whatever it takes.;Не знаю. Но если нет, мы положим этому конец. Во что бы то ни стало.;Я не знаю. Но если это не так, мы это остановим. Чего бы это ни стоило.
+EV900_0180_pl0000;Leon;pl0000;unknown;Long as we stick together, we'll be fine. Come on.;Все будет хорошо. Главное — держаться вместе. Ну же.;Пока мы будем держаться вместе, всё будет хорошо. Вперёд!
+EV900_0206_pl0000;Leon;pl0000;unknown;A parrot?;Попугайчика?;Попугай?
+EV900_2030_pl0000;Leon;pl0000;unknown;We gotta lose that car!;Нужно оторваться от этого вагона!;Нам нужно избавиться от этой машины!
+EV900_2080_pl0000;Leon;pl0000;unknown;Give me your hand!;Дай мне руку!;Дай мне руку!
+EV900_2230_pl0000;Leon;pl0000;unknown;As long as we stick together, we'll be fine. Come on.;Все будет хорошо. Главное, держаться вместе. Ну же.;Пока мы будем держаться вместе, всё будет хорошо. Вперёд!
+EV905_0060_pl0000;Leon;pl0000;unknown;I dunno… Hopefully, they'll have some answers at the police station.;Не знаю... Надеюсь, в участке нам что-нибудь объяснят.;Не знаю… Надеюсь, в полицейском участке у них будут ответы.
+EV905_2140_pl0000;Leon;pl0000;unknown;CLAIRE! CLAIRE, YOU OK!?;Клэр, ты цела?!;КЛЭР! КЛЭР, ТЫ В ПОРЯДКЕ?!
